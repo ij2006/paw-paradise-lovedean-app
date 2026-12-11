@@ -101,8 +101,7 @@
         '<figcaption><strong>Secure, private dog field</strong><span>Lovedean · South Downs National Park</span></figcaption>' +
       '</figure>' +
       '<div class="group home-status">' +
-        info('Opening ' + C.openingDateShort, '', { icon: icon('calendar', 'green'), sub: 'Bookings are open now', extra: 'data-opening' }) +
-        '<div class="cell cell--static" data-after-opening>' + icon('clock', 'green') +
+        '<div class="cell cell--static">' + icon('clock', 'green') +
           '<span class="cell-main"><span class="cell-title">Open today <span id="today-hours"></span></span><span class="cell-sub">Every day, including bank holidays</span></span></div>' +
       '</div>' +
       '<div class="home-book"><a class="btn btn-primary btn-block" href="#/book">Book a session</a></div>' +
@@ -201,7 +200,6 @@
       function g(title, items) { groups.push({ title: title, items: items.filter(Boolean) }); return ''; }
       var _ = '' +
       g('Planning your visit', [
-        faq('When do you open?', '<p>We open on <strong>' + C.openingDate + '</strong>. Bookings are open now. The first sessions available are on the 16th. <a href="#/book">Book your session</a>.</p>').replace('<details class="faq"', '<details class="faq" data-opening'),
         faq('When are you open?', '<p>Sessions run within these hours:</p><ul><li><strong>April – October, Monday to Saturday:</strong> 7:00am – 9:00pm</li><li><strong>April – October, Sundays &amp; Bank Holidays:</strong> 8:00am – 9:00pm</li><li><strong>November – March, all days:</strong> 8:00am – 9:00pm</li></ul><p>Your last session must end by the closing time for that day.</p>'),
         faq('How long is each session?', '<p>Each session is 50 minutes, giving your dog plenty of time to explore, play, train and let off steam.</p>'),
         faq('Can we book a 25 or 30 minute session?', '<p>Not currently. Our planning permission requires sessions to be 50 minutes. We know shorter slots are popular and we\'d love to offer them in the future. Watch this space.</p>'),

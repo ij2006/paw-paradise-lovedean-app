@@ -40,9 +40,5 @@ var PP_CONFIG = {
     facebook:    'https://www.facebook.com/profile.php?id=61590981381275&sk=reviews'
   },
 
-  // Opening banner. It hides itself automatically after openingDay.
-  openingDate: 'Monday 16 November 2026',
-  openingDateShort: 'Monday 16 November',
-  openingDay: '2026-11-16',
   version: '1.2.0'
 };
