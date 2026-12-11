@@ -97,7 +97,7 @@
       return '' +
       '<h1 class="sr-only">Paw Paradise Lovedean</h1>' +
       '<figure class="hero">' +
-        '<img src="images/hero-dog.jpg" alt="Golden retriever standing on the grassy mound in the field" width="900" height="750" />' +
+        '<img src="images/hero-shelter.jpg" alt="Irish setter and golden retriever sitting together in the wooden field shelter" width="1500" height="800" />' +
         '<figcaption><strong>Secure, private dog field</strong><span>Lovedean · South Downs National Park</span></figcaption>' +
       '</figure>' +
       '<div class="group home-status">' +
