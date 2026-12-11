@@ -35,7 +35,7 @@ var PP_CONFIG = {
   },
 
   reviews: {
-    googleRead:  'https://g.page/r/CUw3uVAX6gPIEBM',
+    googleRead:  'https://www.google.com/search?q=Paw+Paradise+Lovedean+Ltd+reviews',
     googleWrite: 'https://g.page/r/CUw3uVAX6gPIEBM/review',
     facebook:    'https://www.facebook.com/profile.php?id=61590981381275&sk=reviews'
   },
