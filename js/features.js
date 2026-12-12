@@ -42,7 +42,7 @@ var PPF = (function () {
     { src: 'pro/pro-3798.jpg', alt: 'Golden retriever bounding over a log towards the camera' },
     { src: 'pro/pro-3607.jpg', alt: 'Wide view across the field to the grassy mound and woodland' },
     { src: 'pro/pro-3698.jpg', alt: 'Irish setter sitting proudly in front of the field shelter' },
-    { src: 'pro/pro-3611.jpg', alt: 'Dog waste bin and poo bag dispenser by the fence' },
+    { src: 'pro/pro-3611.jpg', alt: 'Dog waste bin by the fence' },
     { src: 'pro/pro-3608.jpg', alt: 'The wooden field shelter with its picnic bench and bunting' },
     { src: 'pro/pro-3609.jpg', alt: 'Water tap, hose and dog bowls beside the field shelter' },
     { src: 'pro/pro-3618.jpg', alt: 'The wooden dog walk and ramp in the field' },
